@@ -64,20 +64,21 @@ This version is more optimized for a k3s cluster, but it's virtually the same, s
 The project configuration file defines how Nginx handles traffic for the project. It includes a number of parameters that define server behavior, such as the server name, the SSL certificate and key, the proxy server location, and more.
 
 Here is an example of a project.conf file:
+```
 server {
     listen 80;
-    server_name sailorsdailyjill.social www.sailorsdailyjill.social;
+    server_name www.fqdn.com www.www.fqdn.com;
     return 301 https://$host$request_uri;
 }
 server{
     listen 443 ssl;
-    server_name sailorsdailyjill.social www.sailorsdailyjill.social;
+    server_name www.fqdn.com www.www.fqdn.com;
     if ($scheme != "https") {
         return 301 https://$host$request_uri;
     }
-    ssl_certificate /etc/nginx/ssl/certs/www.sailorsdailyjill.social.crt;
-    ssl_certificate_key /etc/nginx/ssl/private/www.sailorsdailyjill.social-ca.key;
-    ssl_trusted_certificate /etc/nginx/ssl/certs/www.sailorsdailyjill.social-ca.pem;
+    ssl_certificate /etc/nginx/ssl/certs/www.fqdn.com.crt;
+    ssl_certificate_key /etc/nginx/ssl/private/www.fqdn.com-ca.key;
+    ssl_trusted_certificate /etc/nginx/ssl/certs/www.fqdn.com-ca.pem;
     
     location / {
         proxy_pass http://app_servers;
@@ -97,3 +98,5 @@ server{
     }
 }
 ```
+
+It's best to leave most of this the same, save for the name of your FQDN website.
