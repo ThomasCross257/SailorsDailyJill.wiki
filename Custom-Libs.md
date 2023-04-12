@@ -59,3 +59,30 @@ profileUpdate(newUsername, newEmail, newPassword, verifyPassword, usr, newBio, c
 validateImage(imageForm) - This function checks if the uploaded file in the imageForm object is a valid image file. It returns True if the file is valid, otherwise it returns an error message.
 
 form_has_changes(form, user) - This function checks if any of the fields in the form object have been changed from the values in the user object. It returns True if there are changes, otherwise it returns False.
+
+***
+## forms
+
+This is a Python file containing a set of classes that define web forms for various purposes. The forms.py file is used in a Flask web application to receive input data from users and validate it before sending it to the server.
+
+The classes defined in the forms.py file inherit from FlaskForm, which is a base class provided by Flask-WTF extension. Each class represents a different form with its own set of fields and validators.
+
+Here's a brief description of each class in the forms.py file:
+
+BlogForm: This class defines a form for creating a new blog post. It has three fields: title, tags, and content.
+
+EditProfileForm: This class defines a form for editing user profiles. It has fields for the username, bio, password confirmation, profile picture, and color.
+
+EditUserForm: This class defines a form for editing user accounts. It has fields for the username, bio, email, password, password confirmation, profile picture, and admin status.
+
+LoginForm: This class defines a form for user login. It has fields for the username, password, and a "remember me" checkbox.
+
+RegisterForm: This class defines a form for user registration. It has fields for the username, email, password, and password confirmation.
+
+SearchForm: This class defines a form for searching for blog posts. It has a single field for the search query.
+
+ProfileForm: This class defines a form for user profile information. It has a single hidden field for the CSRF token.
+
+DeleteForm: This class defines a form for deleting user accounts. It has a hidden field for the CSRF token, and two submit buttons for confirming or cancelling the action.
+
+VerifyForm: This class defines a form for verifying user email addresses. It has a field for entering the verification code and a submit button.
