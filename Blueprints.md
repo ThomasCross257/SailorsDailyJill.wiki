@@ -15,11 +15,3 @@ Each folder is structured as follows:
 > > > blueprint_name.py
 
 Note that your blueprint's name should be the same name you use for the python folder that controls it.
-
-# Admin
-The admin folder manages the handling viewing, and management of accounts. As well as the creation of new accounts in the database. New functions should follow a similar style to what you see in there.
-
-Always implement error checking to make sure a standard user cannot access this page at all.
-
-# Auth
-The auth folder manages the authentication elements of the website, such as authenticating logins and logouts, as well as integrating 
