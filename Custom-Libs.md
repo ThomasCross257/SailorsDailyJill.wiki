@@ -6,7 +6,7 @@ To supplement the demands of my flask app, and to prevent an even messier codeba
 ***
 
 ## admin_func
-admin_func.py is a Python module that provides two functions to manage users on the admin page.
+admin_func is a Python module that provides two functions to manage users on the admin page.
 
 The first function, searchUsers(search), takes a search string as input and returns a list of matching user records from the user_collection MongoDB collection. The function converts the search string to lowercase and iterates through each user record in the collection, checking if the lowercase username or email address contains the search string. If there is a match, the user record is added to the results list, which is returned at the end of the function. Note that the search functionality differs from the method used to search posts.
 
@@ -28,7 +28,7 @@ secretCreate(): This function generates a random secret key that is used to iden
 password_complexity(form, field): This function is used as a validator for password fields. It checks if the password meets certain criteria, such as minimum length, inclusion of uppercase and lowercase letters, digits, and special characters. If the password does not meet these criteria, a ValidationError is raised.
 
 ***
-## content_func.py
+## content_func
 
 Certainly! Here is a more detailed description of the functions in your content_func.py library file:
 
